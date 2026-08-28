@@ -31,8 +31,8 @@ return [
          * Description rendered on the home page of the API documentation (`/docs/api`).
          */
         'description' => "API Sistem Informasi Kesehatan Satwa Liar (SehatSatli). Dipakai oleh web admin dan mobile app petugas lapangan untuk mencatat dan menindaklanjuti laporan kasus kesehatan satwa liar (pelaporan → investigasi → verifikasi dokter hewan → hasil lab → pengesahan kepala UPT).\n\n"
-            ."**Autentikasi**: kirim `Authorization: Bearer <access_token>` yang didapat dari `POST /auth/login`. Sebagian besar endpoint memerlukan token ini; endpoint yang tidak memerlukan token ditandai terpisah di masing-masing route (lihat grup route di luar middleware `auth:api`).\n\n"
-            ."Lihat juga `docs/design-system.md` di repo untuk ringkasan proses bisnis lengkap yang menjadi acuan pembuatan dokumentasi ini.",
+            . "**Autentikasi**: kirim `Authorization: Bearer <access_token>` yang didapat dari `POST /auth/login`. Sebagian besar endpoint memerlukan token ini; endpoint yang tidak memerlukan token ditandai terpisah di masing-masing route (lihat grup route di luar middleware `auth:api`).\n\n"
+
     ],
 
     /*

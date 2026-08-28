@@ -19,6 +19,7 @@ histori/
 composer.sh
 /database/*
 /database/service-account.json
+/public/.user.ini
 
 # Markdown notes may contain credentials/access info - keep local only
 *.md
