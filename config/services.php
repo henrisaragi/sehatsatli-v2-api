@@ -31,4 +31,10 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // Shared secret untuk endpoint /api/tarik-data yang dipanggil backend sehatsatli-v4.
+    // Kosong = endpoint dimatikan.
+    'tarik_data' => [
+        'key' => env('TARIK_DATA_KEY'),
+    ],
+
 ];
