@@ -27,6 +27,7 @@ use App\Http\Controllers\OfficerController;
 use App\Http\Controllers\CaseDiseaseController;
 use App\Http\Controllers\CommunityReportController;
 use App\Http\Controllers\GeneralReportSourceMobileController;
+use App\Http\Controllers\TarikDataController;
 use Illuminate\Support\Facades\Route;
 
 // Route::post('generalreportdiagnosis/getAll', [GeneralReportDiagnosisController::class, 'getAll']);
@@ -145,6 +146,9 @@ Route::post('auth/password/otp/reset', [PasswordResetOtpController::class, 'rese
 
 //Route::post('masterss', [ApiController::class, 'getMaster']);
 Route::post('locationss', [ApiController::class, 'getLocations']);
+// Tanpa token user; dijaga shared secret header X-Tarik-Data-Key (lihat TarikDataRequest).
+Route::match(['get', 'post'], 'tarik-data', [TarikDataController::class, 'index'])->middleware('throttle:60,1');
+
 Route::get('ping', function () {
     return true;
 });
